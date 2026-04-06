@@ -1,0 +1,85 @@
+/* StudentHome.css */
+
+.student-home {
+    padding: 20px 50px;
+    font-family: Arial, sans-serif;
+}
+
+.student-welcome {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.student-description {
+    color: #555;
+}
+
+.student-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.student-card {
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 30%;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+.student-card h3 {
+    margin-bottom: 10px;
+}
+
+.student-card-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.student-actions {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 40px;
+}
+
+.student-action-card {
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 30%;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.student-action-card:hover {
+    background-color: #eaeaea;
+    transform: translateY(-5px);
+}
+
+.student-action-card h3 {
+    margin-bottom: 10px;
+}
+
+.student-activity {
+    margin-top: 40px;
+}
+
+.student-activity-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.student-activity-item {
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+    font-size: 0.9rem;
+    color: #555;
+}

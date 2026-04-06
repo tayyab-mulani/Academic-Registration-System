@@ -1,0 +1,6 @@
+courseCode,courseName,CRN,Hours,description, prerequisites, instructor,year,semester,weekday,timeStart,timeEnd,classroom,seats,status
+CS101,Intro to CS,12345,4,Learn the basics on CS,,john@example.com,2024,Fall,Monday,09:30 AM,11:30 AM,Room 101,60,Open
+CS102,Data Structures,12346,4,Advanced topics on DS,CS101,jane@example.com,2024,Spring,Wednesday,10:00 AM,12:00 PM,Room 102,50,Open
+DS201,Python Programming,20005,4,Learn the basics on Python,CS101,hanna@example.com,2024,Spring,Wednesday,2:00 PM,4:00 PM,Room 202,50,Open
+DS202,Databases and SQL,20006,4,Learn the basics on SQL,CS101,will@example.com,2024,Spring,Wednesday,6:00 PM,8:00 PM,Room 301,30,Open
+DS203,Machine Learning,20007,4,Learn the basics on ML,CS101;DS201,Mary@example.com,2024,Spring,Wednesday,01:00 PM,04:00 PM,Room 402,60,Open

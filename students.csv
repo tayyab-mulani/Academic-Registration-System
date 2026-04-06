@@ -1,0 +1,17 @@
+studentId,firstName,lastName,email,password,department,degree,major,minor,gpa,enrolledYear,enrolledSemester,status,graduationDate
+S001,John,Doe,john.doe@neu.edu,pass1234,Computer Science,Bachelor,CS,Math,3.8,2021,Fall,Active,2025-06-15
+S002,Jane,Smith,jane.smith@neu.edu,pass5678,Electrical Engineering,Bachelor,EE,Physics,3.5,2020,Spring,Active,2024-05-20
+S003,Mike,Brown,mike.brown@neu.edu,pass9101,Mechanical Engineering,Master,ME,Math,3.9,2022,Winter,Active,2024-12-10
+S004,Emily,Davis,emily.davis@neu.edu,pass1122,Business Administration,Bachelor,BA,Marketing,3.7,2019,Fall,Graduated,2023-05-25
+S005,Sophia,Wilson,sophia.wilson@neu.edu,pass3344,Computer Science,Bachelor,CS,Data Science,3.6,2021,Spring,Active,2025-06-15
+S006,Liam,Johnson,liam.johnson@neu.edu,pass4455,Civil Engineering,Master,CE,Architecture,3.7,2022,Fall,Active,2024-12-15
+S007,Olivia,Martinez,olivia.martinez@neu.edu,pass5566,Biology,Bachelor,Biology,Chemistry,3.5,2020,Winter,Active,2024-06-01
+S008,Ethan,Garcia,ethan.garcia@neu.edu,pass6677,Mathematics,Bachelor,Math,Statistics,3.8,2021,Fall,Active,2025-05-25
+S009,Isabella,Lee,isabella.lee@neu.edu,pass7788,Physics,Master,Physics,Engineering,3.9,2022,Spring,Active,2024-08-30
+S010,James,Hernandez,james.hernandez@neu.edu,pass8899,Chemical Engineering,Bachelor,ChemE,Biotech,3.6,2020,Fall,Active,2024-06-15
+S011,Ava,Lopez,ava.lopez@neu.edu,pass9900,History,Bachelor,History,Art,3.7,2019,Spring,Graduated,2023-06-10
+S012,Benjamin,Anderson,benjamin.anderson@neu.edu,pass0011,Environmental Science,Master,EnvSci,Geology,3.8,2021,Winter,Active,2025-05-30
+S013,Mia,White,mia.white@neu.edu,pass1122,Business Administration,Bachelor,BA,Finance,3.5,2018,Fall,Graduated,2022-05-20
+S014,Elijah,Clark,elijah.clark@neu.edu,pass2233,Aerospace Engineering,Master,AeroE,Robotics,4.0,2022,Fall,Active,2025-12-20
+S015,Abigail,Robinson,abigail.robinson@neu.edu,pass3344,Computer Science,Bachelor,CS,Data Science,3.6,2021,Spring,Active,2025-06-15
+S016,Mulani,Tayyab,st@neu.edu,123456,SES,MS,SES,NA,3.6,2024,Fall,Active,2026-12-01

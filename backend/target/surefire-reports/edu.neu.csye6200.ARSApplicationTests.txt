@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: edu.neu.csye6200.ARSApplicationTests
+-------------------------------------------------------------------------------
+<<<<<<< HEAD
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.048 s -- in edu.neu.csye6200.ARSApplicationTests
+=======
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.313 s -- in edu.neu.csye6200.ARSApplicationTests
+>>>>>>> main

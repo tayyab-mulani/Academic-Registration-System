@@ -1,0 +1,61 @@
+/* Page Layout */
+.about-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about-banner {
+    width: 100%;
+    background: linear-gradient(135deg, #3498db, #2ecc71);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.about-banner h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.about-banner p {
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.about-content section {
+    margin-bottom: 30px;
+}
+
+.about-content h2 {
+    color: #2c3e50;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #34495e;
+}
+
+.about-content ul {
+    list-style: disc;
+    margin-left: 20px;
+    color: #34495e;
+}
+
+.about-content li {
+    margin-bottom: 10px;
+    font-size: 1rem;
+}

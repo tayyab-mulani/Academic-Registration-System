@@ -1,0 +1,85 @@
+/* StudentHome.css */
+
+.faculty-home {
+    padding: 20px 50px;
+    font-family: Arial, sans-serif;
+}
+
+.faculty-welcome {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.faculty-description {
+    color: #555;
+}
+
+.faculty-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.faculty-card {
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 30%;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+.faculty-card h3 {
+    margin-bottom: 10px;
+}
+
+.faculty-card-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.faculty-actions {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 40px;
+}
+
+.faculty-action-card {
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 30%;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.faculty-action-card:hover {
+    background-color: #eaeaea;
+    transform: translateY(-5px);
+}
+
+.faculty-action-card h3 {
+    margin-bottom: 10px;
+}
+
+.faculty-activity {
+    margin-top: 40px;
+}
+
+.faculty-activity-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.faculty-activity-item {
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+    font-size: 0.9rem;
+    color: #555;
+}

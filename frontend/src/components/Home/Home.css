@@ -1,0 +1,52 @@
+/* Main Banner Styles */
+.main-banner {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #ecf0f1;
+    color: #2c3e50;
+}
+
+.main-banner h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.main-banner p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+
+
+
+.cta-button {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    color: white;
+    background-color: #e74c3c;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cta2-button {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    color: white;
+    background-color: #e74c3c;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+
+
+.cta-button:hover {
+    background-color: #c0392b;
+}
+
+.cta2-button:hover {
+    background-color: #c0392b;
+}
+

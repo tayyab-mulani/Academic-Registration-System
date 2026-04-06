@@ -1,0 +1,12 @@
+Employee ID,First Name,Last Name,Email,Password,Title,Department,Office,Hire Date
+FAC001,John,Doe,john.doe@example.com,password123,Professor,Computer Science,Room 201,08-15-2023
+FAC002,Jane,Smith,jane.smith@example.com,password456,Assistant Professor,Mathematics,Room 305,06-10-2023
+FAC003,Albert,Johnson,albert.johnson@example.com,password789,Associate Professor,Physics,Room 112,09-01-2018
+FAC004,Emily,Brown,emily.brown@example.com,password321,Professor,History,Room 204,11-20-2016
+FAC005,Michael,White,michael.white@example.com,password654,Assistant Professor,Chemistry,Room 310,03-25-2019
+FAC006,Sarah,Davis,sarah.davis@example.com,password987,Associate Professor,Biology,Room 410,07-12-2014
+FAC007,David,Martinez,david.martinez@example.com,password135,Professor,Engineering,Room 212,01-10-2011
+FAC008,Laura,Gonzalez,laura.gonzalez@example.com,password246,Assistant Professor,Philosophy,Room 107,05-15-2020
+FAC009,James,Clark,james.clark@example.com,password369,Associate Professor,Economics,Room 205,02-28-2013
+FAC010,Sophia,Allen,sophia.allen@example.com,password468,Professor,Political Science,Room 308,09-22-2017
+FAC011,Tayyab,Mulani,t@neu.edu,123456,Professor,OOD,Room 300, 10-12-2024
